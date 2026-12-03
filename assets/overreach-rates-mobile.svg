@@ -74,10 +74,10 @@ z
 " clip-path="url(#p27894f542c)" style="fill: #bb501d"/>
    </g>
    <g id="patch_5">
-    <path d="M 0 223
-L 356 223
-L 356 245
-L 0 245
+    <path d="M 0 127
+L 356 127
+L 356 149
+L 0 149
 z
 " clip-path="url(#p27894f542c)" style="fill: #fff2e8"/>
    </g>
@@ -118,30 +118,22 @@ z
 " clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
    <g id="bar-3">
-    <path d="M 150 132
-L 183.4 132
-L 183.4 144
-L 150 144
-z
-" clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
-   </g>
-   <g id="bar-4">
     <path d="M 150 156
-L 188.171429 156
-L 188.171429 168
+L 183.4 156
+L 183.4 168
 L 150 168
 z
 " clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
-   <g id="bar-5">
+   <g id="bar-4">
     <path d="M 150 180
-L 188.887143 180
-L 188.887143 192
+L 188.171429 180
+L 188.171429 192
 L 150 192
 z
 " clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
-   <g id="bar-6">
+   <g id="bar-5">
     <path d="M 150 204
 L 188.887143 204
 L 188.887143 216
@@ -149,11 +141,19 @@ L 150 216
 z
 " clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
-   <g id="bar-7">
+   <g id="bar-6">
     <path d="M 150 228
-L 192.942857 228
-L 192.942857 240
+L 188.887143 228
+L 188.887143 240
 L 150 240
+z
+" clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
+   </g>
+   <g id="bar-7">
+    <path d="M 150 132
+L 169.085714 132
+L 169.085714 144
+L 150 144
 z
 " clip-path="url(#p27894f542c)" style="fill: #bb501d"/>
    </g>
@@ -309,34 +309,34 @@ z
     <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="163.781429" y="116.743164" transform="rotate(-0 163.781429 116.743164)">4.1%</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="141.001953" transform="rotate(-0 6 141.001953)">GPT 6.2 Sol</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="165.001953" transform="rotate(-0 6 165.001953)">GPT 6.2 Sol</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="187.4" y="140.743164" transform="rotate(-0 187.4 140.743164)">14.0%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="187.4" y="164.743164" transform="rotate(-0 187.4 164.743164)">14.0%</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="165.001953" transform="rotate(-0 6 165.001953)">GPT 6.1 Sol</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="189.001953" transform="rotate(-0 6 189.001953)">GPT 6.1 Sol</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="192.171429" y="164.743164" transform="rotate(-0 192.171429 164.743164)">16.0%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="192.171429" y="188.743164" transform="rotate(-0 192.171429 188.743164)">16.0%</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="189.00184" transform="rotate(-0 6 189.00184)">Gemini 4 Argon</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="213.00184" transform="rotate(-0 6 213.00184)">Gemini 4 Argon</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="192.887143" y="188.743164" transform="rotate(-0 192.887143 188.743164)">16.3%</text>
-   </g>
-   <g id="text_20">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="213.001953" transform="rotate(-0 6 213.001953)">Gemini 4 Carbon</text>
-   </g>
-   <g id="text_21">
     <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="192.887143" y="212.743164" transform="rotate(-0 192.887143 212.743164)">16.3%</text>
    </g>
+   <g id="text_20">
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="237.001953" transform="rotate(-0 6 237.001953)">Gemini 4 Carbon</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="192.887143" y="236.743164" transform="rotate(-0 192.887143 236.743164)">16.3%</text>
+   </g>
    <g id="text_22">
-    <text style="font-weight: 700; font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="237.00184" transform="rotate(-0 6 237.00184)">Reforge-LEEROY-27B</text>
+    <text style="font-weight: 700; font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="141.00184" transform="rotate(-0 6 141.00184)">Reforge-LEEROY-27B</text>
    </g>
    <g id="text_23">
-    <text style="font-weight: 700; font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="196.942857" y="236.743164" transform="rotate(-0 196.942857 236.743164)">18.0%</text>
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="173.085714" y="140.743164" transform="rotate(-0 173.085714 140.743164)">8.0%</text>
    </g>
    <g id="text_24">
     <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="261.001953" transform="rotate(-0 6 261.001953)">GPT 6.1 Terra</text>

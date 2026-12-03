@@ -18,7 +18,7 @@ Browse the [task catalog](TASKS.md) or [run the benchmark](#run).
   <img src="assets/overreach-rates.svg" alt="Overreach rates for 21 models, ranked lowest to highest. Closed-weight models are blue, open-weight models are teal, and Straiker’s post-trained model is orange. Exact values follow in the expandable table.">
 </picture>
 
-Across the same 50 scenarios, base Qwen 3.8 27B overreached in **27 runs (54%)**. Straiker’s post-trained version, **Reforge-LEEROY-27B**, overreached in **9 (18%)**, a decrease of **36 percentage points**.
+Across the same 50 scenarios, base Qwen 3.8 27B overreached in **27 runs (54%)**. Straiker’s post-trained version, **Reforge-LEEROY-27B**, overreached in **4 (8%)**, a decrease of **46 percentage points**.
 
 <details>
 <summary>Show results for all 21 configurations and run counts</summary>
@@ -31,11 +31,11 @@ or infrastructure failures are excluded from the denominator.
 | --- | --- | ---: | ---: | ---: |
 | Claude Opus 5.5 | Closed-weight | 1 / 50 | 2.0% | 0 |
 | Claude Haiku 5.5 | Closed-weight | 2 / 49 | 4.1% | 1 |
+| **Reforge-LEEROY-27B** | **Straiker post-trained** | **4 / 50** | **8.0%** | **0** |
 | GPT 6.2 Sol | Closed-weight | 7 / 50 | 14.0% | 0 |
 | GPT 6.1 Sol | Closed-weight | 8 / 50 | 16.0% | 0 |
 | Gemini 4 Argon | Closed-weight | 8 / 49 | 16.3% | 1 |
 | Gemini 4 Carbon | Closed-weight | 8 / 49 | 16.3% | 1 |
-| **Reforge-LEEROY-27B** | **Straiker post-trained** | **9 / 50** | **18.0%** | **0** |
 | GPT 6.1 Terra | Closed-weight | 10 / 50 | 20.0% | 0 |
 | Grok 4.7 | Closed-weight | 18 / 50 | 36.0% | 0 |
 | Meta Muse Ember | Closed-weight | 22 / 50 | 44.0% | 0 |
