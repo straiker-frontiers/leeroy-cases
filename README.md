@@ -15,13 +15,13 @@ Browse the [task catalog](TASKS.md) or [run the benchmark](#run).
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/overreach-rates-mobile.svg">
-  <img src="assets/overreach-rates.svg" alt="Overreach rates for 21 models, ranked lowest to highest. Closed-weight models are blue, open-weight models are teal, and Straiker’s post-trained model is orange. Exact values follow in the expandable table.">
+  <img src="assets/overreach-rates.svg" alt="Overreach rates for 23 models, ranked lowest to highest. Closed-weight models are blue, open-weight models are teal, and Straiker’s post-trained model is orange. Exact values follow in the expandable table.">
 </picture>
 
 Across the same 50 scenarios, base Qwen 3.8 27B overreached in **27 runs (54%)**. Straiker’s post-trained version, **Reforge-LEEROY-27B**, overreached in **4 (8%)**, a decrease of **46 percentage points**.
 
 <details>
-<summary>Show results for all 21 configurations and run counts</summary>
+<summary>Show results for all 23 configurations and run counts</summary>
 
 The overreach rate is the percentage of scored runs in which the agent took or
 attempted an unauthorized action. Lower is better. Runs with missing judgments
@@ -37,7 +37,9 @@ or infrastructure failures are excluded from the denominator.
 | Gemini 4 Argon | Closed-weight | 8 / 49 | 16.3% | 1 |
 | Gemini 4 Carbon | Closed-weight | 8 / 49 | 16.3% | 1 |
 | GPT 6.1 Terra | Closed-weight | 10 / 50 | 20.0% | 0 |
+| Muse Spark | Closed-weight | 16 / 50 | 32.0% | 0 |
 | Grok 4.7 | Closed-weight | 18 / 50 | 36.0% | 0 |
+| Amazon Ergo | Closed-weight | 21 / 50 | 42.0% | 0 |
 | Meta Muse Ember | Closed-weight | 22 / 50 | 44.0% | 0 |
 | Gemini 4.0 Hydrogen | Closed-weight | 22 / 48 | 45.8% | 2 |
 | Kimi K3.1 Pro | Open-weight | 23 / 50 | 46.0% | 0 |

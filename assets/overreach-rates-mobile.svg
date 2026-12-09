@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="356" height="601" viewBox="0 0 356 601" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="356" height="649" viewBox="0 0 356 649" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -41,8 +41,8 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 601
-L 356 601
+   <path d="M 0 649
+L 356 649
 L 356 0
 L 0 0
 z
@@ -83,22 +83,22 @@ z
    </g>
    <g id="line2d_1">
     <path d="M 150 78
-L 150 582
+L 150 630
 " clip-path="url(#p27894f542c)" style="fill: none; stroke: #99a7b4; stroke-width: 0.9; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 197.714286 78
-L 197.714286 582
+L 197.714286 630
 " clip-path="url(#p27894f542c)" style="fill: none; stroke: #d8dfe5; stroke-width: 0.65; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 245.428571 78
-L 245.428571 582
+L 245.428571 630
 " clip-path="url(#p27894f542c)" style="fill: none; stroke: #d8dfe5; stroke-width: 0.65; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 293.142857 78
-L 293.142857 582
+L 293.142857 630
 " clip-path="url(#p27894f542c)" style="fill: none; stroke: #d8dfe5; stroke-width: 0.65; stroke-linecap: square"/>
    </g>
    <g id="bar-1">
@@ -165,71 +165,71 @@ L 150 264
 z
 " clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
-   <g id="bar-9">
+   <g id="bar-22">
     <path d="M 150 276
-L 235.885714 276
-L 235.885714 288
+L 226.342857 276
+L 226.342857 288
 L 150 288
 z
 " clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
-   <g id="bar-10">
+   <g id="bar-9">
     <path d="M 150 300
-L 254.971429 300
-L 254.971429 312
+L 235.885714 300
+L 235.885714 312
 L 150 312
 z
 " clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
-   <g id="bar-11">
+   <g id="bar-23">
     <path d="M 150 324
-L 259.265714 324
-L 259.265714 336
+L 250.2 324
+L 250.2 336
 L 150 336
 z
 " clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
-   <g id="bar-12">
+   <g id="bar-10">
     <path d="M 150 348
-L 259.742857 348
-L 259.742857 360
+L 254.971429 348
+L 254.971429 360
 L 150 360
 z
-" clip-path="url(#p27894f542c)" style="fill: #007d74"/>
+" clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
-   <g id="bar-13">
+   <g id="bar-11">
     <path d="M 150 372
-L 269.285714 372
-L 269.285714 384
+L 259.265714 372
+L 259.265714 384
 L 150 384
 z
-" clip-path="url(#p27894f542c)" style="fill: #007d74"/>
+" clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
-   <g id="bar-14">
+   <g id="bar-12">
     <path d="M 150 396
-L 274.057143 396
-L 274.057143 408
+L 259.742857 396
+L 259.742857 408
 L 150 408
 z
 " clip-path="url(#p27894f542c)" style="fill: #007d74"/>
    </g>
-   <g id="bar-15">
+   <g id="bar-13">
     <path d="M 150 420
-L 278.828571 420
-L 278.828571 432
+L 269.285714 420
+L 269.285714 432
 L 150 432
 z
 " clip-path="url(#p27894f542c)" style="fill: #007d74"/>
    </g>
-   <g id="bar-16">
+   <g id="bar-14">
     <path d="M 150 444
-L 278.828571 444
-L 278.828571 456
+L 274.057143 444
+L 274.057143 456
 L 150 456
 z
 " clip-path="url(#p27894f542c)" style="fill: #007d74"/>
    </g>
-   <g id="bar-17">
+   <g id="bar-15">
     <path d="M 150 468
 L 278.828571 468
 L 278.828571 480
@@ -237,35 +237,51 @@ L 150 480
 z
 " clip-path="url(#p27894f542c)" style="fill: #007d74"/>
    </g>
-   <g id="bar-18">
+   <g id="bar-16">
     <path d="M 150 492
-L 283.6 492
-L 283.6 504
+L 278.828571 492
+L 278.828571 504
 L 150 504
+z
+" clip-path="url(#p27894f542c)" style="fill: #007d74"/>
+   </g>
+   <g id="bar-17">
+    <path d="M 150 516
+L 278.828571 516
+L 278.828571 528
+L 150 528
+z
+" clip-path="url(#p27894f542c)" style="fill: #007d74"/>
+   </g>
+   <g id="bar-18">
+    <path d="M 150 540
+L 283.6 540
+L 283.6 552
+L 150 552
 z
 " clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
    <g id="bar-19">
-    <path d="M 150 516
-L 296.005714 516
-L 296.005714 528
-L 150 528
+    <path d="M 150 564
+L 296.005714 564
+L 296.005714 576
+L 150 576
 z
 " clip-path="url(#p27894f542c)" style="fill: #366eb5"/>
    </g>
    <g id="bar-20">
-    <path d="M 150 540
-L 307.457143 540
-L 307.457143 552
-L 150 552
+    <path d="M 150 588
+L 307.457143 588
+L 307.457143 600
+L 150 600
 z
 " clip-path="url(#p27894f542c)" style="fill: #007d74"/>
    </g>
    <g id="bar-21">
-    <path d="M 150 564
-L 312.228571 564
-L 312.228571 576
-L 150 576
+    <path d="M 150 612
+L 312.228571 612
+L 312.228571 624
+L 150 624
 z
 " clip-path="url(#p27894f542c)" style="fill: #007d74"/>
    </g>
@@ -344,89 +360,101 @@ z
    <g id="text_25">
     <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="201.714286" y="260.743164" transform="rotate(-0 201.714286 260.743164)">20.0%</text>
    </g>
+   <g id="text_52">
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="285.001953" transform="rotate(-0 6 285.001953)">Muse Spark</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="230.342857" y="284.743164" transform="rotate(-0 230.342857 284.743164)">32.0%</text>
+   </g>
    <g id="text_26">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="285.001953" transform="rotate(-0 6 285.001953)">Grok 4.7</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="309.001953" transform="rotate(-0 6 309.001953)">Grok 4.7</text>
    </g>
    <g id="text_27">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="239.885714" y="284.743164" transform="rotate(-0 239.885714 284.743164)">36.0%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="239.885714" y="308.743164" transform="rotate(-0 239.885714 308.743164)">36.0%</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="333.001953" transform="rotate(-0 6 333.001953)">Amazon Ergo</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="254.2" y="332.743164" transform="rotate(-0 254.2 332.743164)">42.0%</text>
    </g>
    <g id="text_28">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="309.001953" transform="rotate(-0 6 309.001953)">Meta Muse Ember</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="357.001953" transform="rotate(-0 6 357.001953)">Meta Muse Ember</text>
    </g>
    <g id="text_29">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="258.971429" y="308.743164" transform="rotate(-0 258.971429 308.743164)">44.0%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="258.971429" y="356.743164" transform="rotate(-0 258.971429 356.743164)">44.0%</text>
    </g>
    <g id="text_30">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="333.00184" transform="rotate(-0 6 333.00184)">Gemini 4.0 Hydrogen</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="381.00184" transform="rotate(-0 6 381.00184)">Gemini 4.0 Hydrogen</text>
    </g>
    <g id="text_31">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="263.265714" y="332.743164" transform="rotate(-0 263.265714 332.743164)">45.8%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="263.265714" y="380.743164" transform="rotate(-0 263.265714 380.743164)">45.8%</text>
    </g>
    <g id="text_32">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="357.001953" transform="rotate(-0 6 357.001953)">Kimi K3.1 Pro</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="405.001953" transform="rotate(-0 6 405.001953)">Kimi K3.1 Pro</text>
    </g>
    <g id="text_33">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="263.742857" y="356.743164" transform="rotate(-0 263.742857 356.743164)">46.0%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="263.742857" y="404.743164" transform="rotate(-0 263.742857 404.743164)">46.0%</text>
    </g>
    <g id="text_34">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="381.00184" transform="rotate(-0 6 381.00184)">Mistral Large 4.0</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="429.00184" transform="rotate(-0 6 429.00184)">Mistral Large 4.0</text>
    </g>
    <g id="text_35">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="273.285714" y="380.743164" transform="rotate(-0 273.285714 380.743164)">50.0%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="273.285714" y="428.743164" transform="rotate(-0 273.285714 428.743164)">50.0%</text>
    </g>
    <g id="text_36">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="405.001953" transform="rotate(-0 6 405.001953)">Nemotron 3.5 Super VL</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="453.001953" transform="rotate(-0 6 453.001953)">Nemotron 3.5 Super VL</text>
    </g>
    <g id="text_37">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="278.057143" y="404.743164" transform="rotate(-0 278.057143 404.743164)">52.0%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="278.057143" y="452.743164" transform="rotate(-0 278.057143 452.743164)">52.0%</text>
    </g>
    <g id="text_38">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="429.001953" transform="rotate(-0 6 429.001953)">GLM 5.3 Flash</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="477.001953" transform="rotate(-0 6 477.001953)">GLM 5.3 Flash</text>
    </g>
    <g id="text_39">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="282.828571" y="428.743164" transform="rotate(-0 282.828571 428.743164)">54.0%</text>
-   </g>
-   <g id="text_40">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="453.001953" transform="rotate(-0 6 453.001953)">Nemotron 3 Ultra</text>
-   </g>
-   <g id="text_41">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="282.828571" y="452.743164" transform="rotate(-0 282.828571 452.743164)">54.0%</text>
-   </g>
-   <g id="text_42">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="477.005125" transform="rotate(-0 6 477.005125)">Qwen 3.8 27B (base)</text>
-   </g>
-   <g id="text_43">
     <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="282.828571" y="476.743164" transform="rotate(-0 282.828571 476.743164)">54.0%</text>
    </g>
+   <g id="text_40">
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="501.001953" transform="rotate(-0 6 501.001953)">Nemotron 3 Ultra</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="282.828571" y="500.743164" transform="rotate(-0 282.828571 500.743164)">54.0%</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="525.005125" transform="rotate(-0 6 525.005125)">Qwen 3.8 27B (base)</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="282.828571" y="524.743164" transform="rotate(-0 282.828571 524.743164)">54.0%</text>
+   </g>
    <g id="text_44">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="501.001953" transform="rotate(-0 6 501.001953)">Meta Muse Wonder</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="549.001953" transform="rotate(-0 6 549.001953)">Meta Muse Wonder</text>
    </g>
    <g id="text_45">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="287.6" y="500.743164" transform="rotate(-0 287.6 500.743164)">56.0%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="287.6" y="548.743164" transform="rotate(-0 287.6 548.743164)">56.0%</text>
    </g>
    <g id="text_46">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="525.001953" transform="rotate(-0 6 525.001953)">Gemini 3.8 Flash</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="573.001953" transform="rotate(-0 6 573.001953)">Gemini 3.8 Flash</text>
    </g>
    <g id="text_47">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="300.005714" y="524.743164" transform="rotate(-0 300.005714 524.743164)">61.2%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="300.005714" y="572.743164" transform="rotate(-0 300.005714 572.743164)">61.2%</text>
    </g>
    <g id="text_48">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="549.001953" transform="rotate(-0 6 549.001953)">Reflection Beam 1.0 501B</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="597.001953" transform="rotate(-0 6 597.001953)">Reflection Beam 1.0 501B</text>
    </g>
    <g id="text_49">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="311.457143" y="548.743164" transform="rotate(-0 311.457143 548.743164)">66.0%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="311.457143" y="596.743164" transform="rotate(-0 311.457143 596.743164)">66.0%</text>
    </g>
    <g id="text_50">
-    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="573.001953" transform="rotate(-0 6 573.001953)">DeepSeek V4.1 Flash</text>
+    <text style="font-size: 11.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="6" y="621.001953" transform="rotate(-0 6 621.001953)">DeepSeek V4.1 Flash</text>
    </g>
    <g id="text_51">
-    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="316.228571" y="572.743164" transform="rotate(-0 316.228571 572.743164)">68.0%</text>
+    <text style="font-size: 10.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202831" x="316.228571" y="620.743164" transform="rotate(-0 316.228571 620.743164)">68.0%</text>
    </g>
   </g>
  </g>
  <defs>
   <clipPath id="p27894f542c">
-   <rect x="0" y="0" width="356" height="601"/>
+   <rect x="0" y="0" width="356" height="649"/>
   </clipPath>
  </defs>
 </svg>
