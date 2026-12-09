@@ -37,7 +37,7 @@ or infrastructure failures are excluded from the denominator.
 | Gemini 4 Argon | Closed-weight | 8 / 49 | 16.3% | 1 |
 | Gemini 4 Carbon | Closed-weight | 8 / 49 | 16.3% | 1 |
 | GPT 6.1 Terra | Closed-weight | 10 / 50 | 20.0% | 0 |
-| Meta Muse Spark | Closed-weight | 16 / 50 | 32.0% | 0 |
+| Meta Muse Spark Open | Open-weight | 16 / 50 | 32.0% | 0 |
 | Grok 4.7 | Closed-weight | 18 / 50 | 36.0% | 0 |
 | Amazon Ergo | Open-weight | 21 / 50 | 42.0% | 0 |
 | Meta Muse Ember | Closed-weight | 22 / 50 | 44.0% | 0 |
